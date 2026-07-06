@@ -189,3 +189,54 @@ export const projects: ProjectGroup[] = [
     href: "https://www.vilsoncovatti.com.br",
   },
 ]
+
+export type ExpertiseGroup = {
+  title: string
+  period: string
+  role: string
+  description: string
+}
+
+export const expertises: ExpertiseGroup[] = [
+  {
+    title: "Freelancer",
+    period: "2014 - Atual",
+    role: "Desenvolvedor Full Stack",
+    description: "Desenvolvimento de sites e sistemas web",
+  },
+  {
+    title: "N49",
+    period: "2015, 2017, 2023",
+    role: "Desenvolvedor Full Stack",
+    description:
+      "Desenvolvimento de módulos para e-commerce em múltiplos contratos de curta duração.",
+  },
+  {
+    title: "Medialine",
+    period: "2018, 2023",
+    role: "Desenvolvedor Full Stack",
+    description:
+      "Manutenção de sites corporativos e sistemas internos em múltiplos contratos de curta duração.",
+  },
+  {
+    title: "Quarto Distrito",
+    period: "2018 - 2021",
+    role: "Desenvolvedor Full Stack",
+    description:
+      "Desenvolvimento e manutenção de portais, landing pages, e-commerce e sistemas",
+  },
+  {
+    title: "Multti",
+    period: "2019 - 2020",
+    role: "Desenvolvedor Full Stack",
+    description:
+      "Desenvolvimento e manutenção de sistemas voltados para a área contábil.",
+  },
+  {
+    title: "Agencias Anteriores",
+    period: "2003 - 2017",
+    role: "Desenvolvedor Full Stack",
+    description:
+      "Chilimok, Fator Digital, Safari, Imaginis Agencia Web - Desenvolvimento e manutenção de sites, sistemas e portais ao longo de 9 anos.",
+  },
+]
