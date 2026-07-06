@@ -24,7 +24,7 @@ export const profile = {
     },
     {
       label: "Whatsapp",
-      href: "https://wa.me/55519981227017",
+      href: "https://wa.me/555198122701",
       icon: IconBrandWhatsappFilled,
     },
     {

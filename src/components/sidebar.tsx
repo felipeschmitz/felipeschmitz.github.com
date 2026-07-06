@@ -1,4 +1,9 @@
 import { ThemeToggle } from "@/components/theme-toggle"
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip"
 import { profile } from "@/lib/data"
 import { motion } from "framer-motion"
 import { useEffect, useState } from "react"
@@ -92,15 +97,20 @@ export function Sidebar() {
         {profile.socials.map(({ label, href, icon: Icon }) => {
           return (
             <li key={label}>
-              <a
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={label}
-                className="block text-muted-foreground transition-colors hover:text-primary"
-              >
-                <Icon className="size-6" />
-              </a>
+              <Tooltip>
+                <TooltipTrigger>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={label}
+                    className="block text-muted-foreground transition-colors hover:text-primary"
+                  >
+                    <Icon className="size-6" />
+                  </a>
+                </TooltipTrigger>
+                <TooltipContent>{label}</TooltipContent>
+              </Tooltip>
             </li>
           )
         })}
